@@ -1,0 +1,27 @@
+{
+  "name": "server-baileyspro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "author": "Ahmad",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "axios": "^1.7.9",
+    "body-parser": "^1.20.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "libsignal": "^2.0.1",
+    "link-preview-js": "^3.0.13",
+    "mime-types": "^3.0.1",
+    "mysql2": "^3.14.2",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.32.6",
+    "socket.io": "^4.8.1"
+  }
+}
